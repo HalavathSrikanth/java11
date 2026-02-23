@@ -1,0 +1,29 @@
+package com.ps.in;
+
+public class Sum_2_LargestIn_3_Integer {
+
+	public static void main(String[] args) {
+		int num = 123;
+		int largest = 0;
+		int secondlargest = 0;
+		
+			while (num>0) {
+				int digit = num%10;
+				
+				if(digit>largest) {
+					secondlargest=largest;
+					largest=digit;
+				}
+					else if(digit>secondlargest) {
+						secondlargest=digit;
+						
+					}
+				num = num/10;
+				}
+			int sum =(largest+secondlargest);
+			System.out.println(sum);
+		}
+
+	}
+
+
